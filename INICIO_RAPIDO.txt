@@ -1,0 +1,42 @@
+POLE DRAFT — INICIO RÁPIDO
+
+1) XAMPP
+- Abrí XAMPP.
+- Start Apache.
+- Start MySQL.
+
+2) API
+Copiá la carpeta `api` a:
+C:\xampp\htdocs\pole-draft-api\
+
+3) BASE DE DATOS
+Abrí:
+http://localhost/phpmyadmin
+
+Importá:
+database\pole_draft.sql
+
+4) PRIMERA PRUEBA
+Abrí:
+http://localhost/pole-draft-api/niveles.php
+
+Tiene que aparecer JSON con los tres niveles.
+
+El sorteo se prueba desde la aplicación, porque ahora necesita el nivel y el ID de una partida activa.
+
+5) VUE
+Abrí una terminal dentro de:
+frontend
+
+Ejecutá:
+npm install
+npm run dev
+
+Abrí la dirección que muestre Vite, normalmente:
+http://localhost:5173/
+
+6) SI ALGO FALLA
+- Si la API no devuelve JSON: revisar Apache, MySQL y la importación SQL.
+- Si dice que no puede conectar con MySQL: revisar api\conexion.php.
+- Si Vue no puede llamar a PHP: revisar que la carpeta sea exactamente C:\xampp\htdocs\pole-draft-api\.
+- Si npm falla: verificar que Node.js y npm estén instalados.
